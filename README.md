@@ -12,5 +12,5 @@ The core ranking engine for **Wotaly**, designed to handle high-concurrency disc
 ## Installation
 
 ```bash
-go get [github.com/wotaly/algorithm](https://github.com/wotaly/algorithm)
+go get github.com/wotaly/algorithm
 ```
