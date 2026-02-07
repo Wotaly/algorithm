@@ -1,4 +1,4 @@
-# wotaly Feed Algorithm
+# Wotaly Feed Algorithm
 
 The core ranking engine for **Wotaly**, designed to handle high-concurrency discovery feeds (10k+ concurrent users). This library implements a time-decayed gravity algorithm with personalized affinity boosting.
 
